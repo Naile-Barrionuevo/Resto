@@ -1,0 +1,76 @@
+/* Mover los bullets del slider más abajo */
+.swiper-pagination {
+  position: relative;
+  bottom: -48px !important;
+  margin-top: 1.5rem !important;
+  z-index: 2;
+}
+/* Forzar estilos de bullets Swiper con selectores puros y alta especificidad */
+.swiper-pagination-bullet,
+.swiper-pagination-bullets .swiper-pagination-bullet {
+  background: #fff !important;
+  border: 2px solid var(--color-header-footer) !important;
+  opacity: 1 !important;
+  width: 13px !important;
+  height: 13px !important;
+  margin: 0 7px !important;
+  box-shadow: 0 1px 4px #2f2a2612 !important;
+  transition: border 0.2s, background 0.2s !important;
+}
+.swiper-pagination-bullet-active,
+.swiper-pagination-bullets .swiper-pagination-bullet-active {
+  background: var(--color-header-footer) !important;
+  border: 2px solid var(--color-header-footer) !important;
+  opacity: 1 !important;
+}
+/* Forzar estilos de bullets Swiper globalmente */
+:global(.swiper-pagination-bullet) {
+  background: #fff !important;
+  border: 2px solid var(--color-header-footer) !important;
+  opacity: 1 !important;
+  width: 13px !important;
+  height: 13px !important;
+  margin: 0 7px !important;
+  box-shadow: 0 1px 4px #2f2a2612 !important;
+  transition: border 0.2s, background 0.2s !important;
+}
+:global(.swiper-pagination-bullet-active) {
+  background: var(--color-header-footer) !important;
+  border: 2px solid var(--color-header-footer) !important;
+  opacity: 1 !important;
+}
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700&display=swap');
+
+
+:root {
+  --color-bg: #f5f3ea;
+  --color-header-footer: #5a6142;
+  --color-accent: #bfa15a;
+  --color-button: #5a6142;
+  --color-text: #3a3326;
+  --font-title: 'Playfair Display', serif;
+  --font-body: 'Open Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+* {
+  box-sizing: border-box;
+}

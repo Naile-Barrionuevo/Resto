@@ -1,0 +1,61 @@
+/* Footer más compacto y claro */
+.footer {
+  background: var(--color-header-footer);
+  color: #fff;
+  padding: 1.1rem 1.5rem 0.7rem 1.5rem;
+  font-family: var(--font-body);
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 -1px 8px #2f2a2612;
+}
+.infoSection {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.infoSection h4 {
+  color: var(--color-accent);
+  font-family: var(--font-title);
+  margin-bottom: 0.5rem;
+}
+.infoSection ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.infoSection ul li {
+  margin-bottom: 0.3rem;
+}
+.infoSection a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.infoSection a:hover {
+  color: var(--color-accent);
+}
+.socialIcons a {
+  margin-right: 1rem;
+  color: var(--color-accent);
+  font-size: 1.3rem;
+  transition: color 0.3s ease;
+}
+.socialIcons a:hover {
+  color: #fff;
+}
+.copy {
+  text-align: center;
+  margin-top: 0.7rem;
+  font-size: 0.92rem;
+  color: #bfa15a;
+}
+@media (max-width: 768px) {
+  .infoSection {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .footer {
+    padding: 0.7rem 0.5rem 0.5rem 0.5rem;
+    border-radius: 0 0 10px 10px;
+  }
+}

@@ -1,0 +1,141 @@
+.sliderPromos {
+  width: 90%;
+  margin: 0 auto 3.5rem auto;
+  background: var(--color-bg);
+  padding: 2.7rem 0 3.1rem 0;
+}
+.swiper {
+  width: 100%;
+  height: 150px;
+}
+.card {
+  position: relative;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px #2f2a2612;
+  overflow: hidden;
+  height: 150px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  margin: 0 8px;
+}
+.image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  transition: filter 0.3s ease;
+}
+.cardOverlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 1.2rem 1.5rem;
+  z-index: 2;
+  pointer-events: none;
+}
+.cardText {
+  color: #fff;
+  font-size: 1.25rem;
+  font-family: var(--font-title);
+  font-weight: 700;
+  text-shadow: 0 2px 8px #2f2a26cc;
+  margin-bottom: 0.7rem;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  pointer-events: auto;
+}
+.cardCta {
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4rem 1.1rem;
+  font-family: var(--font-title);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  text-transform: none;
+  box-shadow: 0 2px 8px #2f2a2622;
+  margin-bottom: 0.2rem;
+  pointer-events: auto;
+}
+.cardCta:hover {
+  background: #bfa15aee;
+  transform: translateY(-2px) scale(1.04);
+}
+
+.swiper-pagination {
+  position: relative;
+  bottom: -48px !important;
+  margin-top: 1.5rem !important;
+  z-index: 2;
+}
+.swiper-pagination-bullet {
+  background: #fff !important;
+  border: 2px solid var(--color-header-footer) !important;
+  opacity: 1 !important;
+  width: 13px !important;
+  height: 13px !important;
+  margin: 0 7px !important;
+  box-shadow: 0 1px 4px #2f2a2612 !important;
+  transition: border 0.2s, background 0.2s !important;
+}
+.swiper-pagination-bullet-active {
+  background: var(--color-header-footer) !important;
+  border: 2px solid var(--color-header-footer) !important;
+  opacity: 1 !important;
+}
+@media (max-width: 1024px) {
+  .swiper, .card, .image {
+    height: 110px;
+  }
+}
+@media (max-width: 768px) {
+  .sliderPromos {
+    padding: 0.3rem 0 0.5rem 0;
+  }
+  .swiper {
+    height: 70px;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+  .card {
+    height: 70px;
+    border-radius: 10px;
+    margin: 0 2px;
+    box-shadow: 0 1px 4px #2f2a2612;
+  }
+  .image {
+    height: 70px;
+    border-radius: 10px;
+  }
+  .cardOverlay {
+    padding: 0.2rem 0.3rem;
+  }
+  .cardText {
+    font-size: 0.8rem;
+    margin-bottom: 0.1rem;
+  }
+  .cardCta {
+    font-size: 0.7rem;
+    padding: 0.1rem 0.3rem;
+    border-radius: 4px;
+  }
+  .swiper-pagination {
+    bottom: -6px !important;
+  }
+  .swiper-pagination-bullet {
+    width: 8px;
+    height: 8px;
+    margin: 0 2px !important;
+  }
+}
